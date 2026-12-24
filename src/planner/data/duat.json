@@ -1,0 +1,418 @@
+[
+  {
+    "number": 1,
+    "name": "Syedna Zoeb bin Moosa al-Waade'ee RA",
+    "years": "1138–1151",
+    "restingPlace": "Huth, Yemen",
+    "mazaarId": null,
+    "note": "Exact site unknown"
+  },
+  {
+    "number": 2,
+    "name": "Syedna Ibrahim bin Husain al-Haamedi RA",
+    "years": "1151–1162",
+    "restingPlace": "Ghayl Bani Hamid, Sana'a, Yemen",
+    "mazaarId": "mazaar-of-syedna-ibrahim-al-hamidi",
+    "note": null
+  },
+  {
+    "number": 3,
+    "name": "Syedna Hatim Mohyiddin bin Ibrahim al-Haamedi RA",
+    "years": "1162–1199",
+    "restingPlace": "Hutaib, Haraz, Yemen",
+    "mazaarId": "mazaar-of-syedna-hatim",
+    "note": null
+  },
+  {
+    "number": 4,
+    "name": "Syedna Ali Shamsuddin bin Hatim al-Haamedi RA",
+    "years": "1199–1209",
+    "restingPlace": "Sana'a, Yemen",
+    "mazaarId": null,
+    "note": "Exact site unknown"
+  },
+  {
+    "number": 5,
+    "name": "Syedna Ali bin Mohammed bin il-Waleed RA",
+    "years": "1209–1215",
+    "restingPlace": "Al-Aghmur, Haraz, Yemen",
+    "mazaarId": null,
+    "note": "Exact site unknown"
+  },
+  {
+    "number": 6,
+    "name": "Syedna Ali bin Hanzala al-Waade'ee RA",
+    "years": "1215–1229",
+    "restingPlace": "Hamdan, Yemen",
+    "mazaarId": null,
+    "note": "Exact site unknown"
+  },
+  {
+    "number": 7,
+    "name": "Syedna Ahmed bin Mubarak al-Waleed RA",
+    "years": "1229–1230",
+    "restingPlace": "Hamdan, Yemen",
+    "mazaarId": null,
+    "note": "Exact site not yet known"
+  },
+  {
+    "number": 8,
+    "name": "Syedna Husain bin Ali bin Mohammed bin il-Waleed RA",
+    "years": "1230–1268",
+    "restingPlace": "Sana'a, Yemen",
+    "mazaarId": null,
+    "note": "Exact site unknown"
+  },
+  {
+    "number": 9,
+    "name": "Syedna Ali bin Husain bin Ali bin il-Waleed RA",
+    "years": "1268–1284",
+    "restingPlace": "Sana'a, Yemen",
+    "mazaarId": null,
+    "note": "Exact site unknown"
+  },
+  {
+    "number": 10,
+    "name": "Syedna Ali bin Husain bin Ali bin Hanzala RA",
+    "years": "1284–1287",
+    "restingPlace": "Sana'a, Yemen",
+    "mazaarId": null,
+    "note": "Exact site unknown"
+  },
+  {
+    "number": 11,
+    "name": "Syedna Ibrahim bin Husain al-Waleed RA",
+    "years": "1287–1328",
+    "restingPlace": "Hisn Af'ida, Hafat Idris, Yemen",
+    "mazaarId": "hisn-afida",
+    "note": null
+  },
+  {
+    "number": 12,
+    "name": "Syedna Mohammed bin Hatim al-Waleed RA",
+    "years": "1328–1329",
+    "restingPlace": "Hisn Af'ida, Hafat Idris, Yemen",
+    "mazaarId": "hisn-afida",
+    "note": null
+  },
+  {
+    "number": 13,
+    "name": "Syedna Ali Shamsuddin I bin Ibrahim RA",
+    "years": "1329–1345",
+    "restingPlace": "Hisn Af'ida, Hafat Idris, Yemen",
+    "mazaarId": "hisn-afida",
+    "note": null
+  },
+  {
+    "number": 14,
+    "name": "Syedna Abdul Muttalib Najmuddin bin Mohammed RA",
+    "years": "1345–1354",
+    "restingPlace": "Zimarmar Fort, Yemen",
+    "mazaarId": "zimarmar-fort",
+    "note": null
+  },
+  {
+    "number": 15,
+    "name": "Syedna Abbas bin Mohammed RA",
+    "years": "1354–1378",
+    "restingPlace": "Mashahad, Yemen",
+    "mazaarId": null,
+    "note": "Not yet located on the map"
+  },
+  {
+    "number": 16,
+    "name": "Syedna Abdullah Fakhruddin bin Ali RA",
+    "years": "1378–1407",
+    "restingPlace": "Zimarmar Fort, Yemen",
+    "mazaarId": "zimarmar-fort",
+    "note": null
+  },
+  {
+    "number": 17,
+    "name": "Syedna Hasan Badruddin I bin Abdullah Fakhruddin RA",
+    "years": "1407–1418",
+    "restingPlace": "Zimarmar Fort, Yemen",
+    "mazaarId": "zimarmar-fort",
+    "note": null
+  },
+  {
+    "number": 18,
+    "name": "Syedna Ali Shamsuddin II bin Abdullah Fakhruddin RA",
+    "years": "1418–1428",
+    "restingPlace": "Al-Shariqa, Haraz, Yemen",
+    "mazaarId": null,
+    "note": "Not yet located on the map"
+  },
+  {
+    "number": 19,
+    "name": "Syedna Idris Imaduddin bin Hasan Badruddin RA",
+    "years": "1429–1467",
+    "restingPlace": "Shibam, Haraz, Yemen",
+    "mazaarId": null,
+    "note": "Not yet located on the map"
+  },
+  {
+    "number": 20,
+    "name": "Syedna Hasan Badruddin II bin Idris Imaduddin RA",
+    "years": "1467–1512",
+    "restingPlace": "Masar, Haraz, Yemen",
+    "mazaarId": "masar",
+    "note": null
+  },
+  {
+    "number": 21,
+    "name": "Syedna Husain Husamuddin bin Idris Imaduddin RA",
+    "years": "1512–1527",
+    "restingPlace": "Masar, Haraz, Yemen",
+    "mazaarId": "masar",
+    "note": null
+  },
+  {
+    "number": 22,
+    "name": "Syedna Ali Shamsuddin III bin Husain Husamuddin RA",
+    "years": "1527",
+    "restingPlace": "Masar, Haraz, Yemen",
+    "mazaarId": "masar",
+    "note": null
+  },
+  {
+    "number": 23,
+    "name": "Syedna Mohammed Ezzuddin I bin Hasan Badruddin RA",
+    "years": "1527–1539",
+    "restingPlace": "Zabid, Yemen",
+    "mazaarId": "mazaar-of-syedna-mohammed-ezzuddin",
+    "note": null
+  },
+  {
+    "number": 24,
+    "name": "Syedna Yusuf Najmuddin I bin Sulaiman RA",
+    "years": "1539–1567",
+    "restingPlace": "Taibah, Yemen",
+    "mazaarId": null,
+    "note": "Not yet located on the map"
+  },
+  {
+    "number": 25,
+    "name": "Syedna Jalal Shamsuddin RA",
+    "years": "1567–1568",
+    "restingPlace": "Ahmedabad, India",
+    "mazaarId": "mazar-e-qutbi",
+    "note": null
+  },
+  {
+    "number": 26,
+    "name": "Syedna Dawood bin Ajabshah RA",
+    "years": "1568–1589",
+    "restingPlace": "Ahmedabad, India",
+    "mazaarId": "mazar-e-qutbi",
+    "note": null
+  },
+  {
+    "number": 27,
+    "name": "Syedna Dawood bin Qutubshah RA",
+    "years": "1589–1612",
+    "restingPlace": "Ahmedabad, India",
+    "mazaarId": "mazar-e-qutbi",
+    "note": null
+  },
+  {
+    "number": 28,
+    "name": "Syedna Shaikh Adam Safiyuddin RA",
+    "years": "1612–1621",
+    "restingPlace": "Ahmedabad, India",
+    "mazaarId": "mazar-e-qutbi",
+    "note": null
+  },
+  {
+    "number": 29,
+    "name": "Syedna Abduttayyeb Zakiuddin RA",
+    "years": "1622–1633",
+    "restingPlace": "Ahmedabad, India",
+    "mazaarId": "mazar-e-qutbi",
+    "note": null
+  },
+  {
+    "number": 30,
+    "name": "Syedna Ali Shamsuddin IV bin Moulai Hasan RA",
+    "years": "1633–1634",
+    "restingPlace": "Yemen",
+    "mazaarId": null,
+    "note": "Exact site not given"
+  },
+  {
+    "number": 31,
+    "name": "Syedna Qasimkhan Zainuddin RA",
+    "years": "1634–1646",
+    "restingPlace": "Ahmedabad, India",
+    "mazaarId": "mazar-e-qutbi",
+    "note": null
+  },
+  {
+    "number": 32,
+    "name": "Syedna Qutubkhan Qutbuddin Shaheed RA",
+    "years": "1646–1648",
+    "restingPlace": "Ahmedabad, India",
+    "mazaarId": "mazar-e-qutbi",
+    "note": null
+  },
+  {
+    "number": 33,
+    "name": "Syedna Firkhan Shujauddin RA",
+    "years": "1648–1657",
+    "restingPlace": "Ahmedabad, India",
+    "mazaarId": "mazar-e-qutbi",
+    "note": null
+  },
+  {
+    "number": 34,
+    "name": "Syedna Ismail Badruddin RA",
+    "years": "1657–1676",
+    "restingPlace": "Jamnagar, India",
+    "mazaarId": "mazar-e-badri",
+    "note": null
+  },
+  {
+    "number": 35,
+    "name": "Syedna Abduttayyeb Zakiuddin RA",
+    "years": "1676–1692",
+    "restingPlace": "Jamnagar, India",
+    "mazaarId": "mazar-e-badri",
+    "note": null
+  },
+  {
+    "number": 36,
+    "name": "Syedna Moosa Kalimuddin RA",
+    "years": "1692–1711",
+    "restingPlace": "Jamnagar, India",
+    "mazaarId": "mazar-e-badri",
+    "note": null
+  },
+  {
+    "number": 37,
+    "name": "Syedna Noor Mohammed Nooruddin RA",
+    "years": "1711–1719",
+    "restingPlace": "Mandvi, India",
+    "mazaarId": "mazar-e-noorani",
+    "note": null
+  },
+  {
+    "number": 38,
+    "name": "Syedna Ismail Badruddin Saani RA",
+    "years": "1719–1738",
+    "restingPlace": "Jamnagar, India",
+    "mazaarId": "mazar-e-badri",
+    "note": null
+  },
+  {
+    "number": 39,
+    "name": "Syedna Ibrahim Wajihuddin RA",
+    "years": "1738–1756",
+    "restingPlace": "Ujjain, India",
+    "mazaarId": "mazar-e-najmi",
+    "note": null
+  },
+  {
+    "number": 40,
+    "name": "Syedna Hebatullah il-Moayyed Fiddeen RA",
+    "years": "1756–1780",
+    "restingPlace": "Ujjain, India",
+    "mazaarId": "mazar-e-najmi",
+    "note": null
+  },
+  {
+    "number": 41,
+    "name": "Syedna Abduttayyeb Zakiuddin RA",
+    "years": "1780–1787",
+    "restingPlace": "Burhanpur, India",
+    "mazaarId": "dargah-e-hakimi",
+    "note": null
+  },
+  {
+    "number": 42,
+    "name": "Syedna Yusuf Najmuddin RA",
+    "years": "1787–1799",
+    "restingPlace": "Surat, India",
+    "mazaarId": "mazar-e-saifee",
+    "note": null
+  },
+  {
+    "number": 43,
+    "name": "Syedna Abdeali Saifuddin RA",
+    "years": "1799–1817",
+    "restingPlace": "Surat, India",
+    "mazaarId": "mazar-e-saifee",
+    "note": null
+  },
+  {
+    "number": 44,
+    "name": "Syedna Mohammed Ezzuddin RA",
+    "years": "1817–1821",
+    "restingPlace": "Surat, India",
+    "mazaarId": "mazar-e-saifee",
+    "note": null
+  },
+  {
+    "number": 45,
+    "name": "Syedna Tayyeb Zainuddin RA",
+    "years": "1821–1836",
+    "restingPlace": "Surat, India",
+    "mazaarId": "mazar-e-saifee",
+    "note": null
+  },
+  {
+    "number": 46,
+    "name": "Syedna Mohammed Badruddin RA",
+    "years": "1836–1840",
+    "restingPlace": "Surat, India",
+    "mazaarId": "mazar-e-saifee",
+    "note": null
+  },
+  {
+    "number": 47,
+    "name": "Syedna Abdulqadir Najmuddin RA",
+    "years": "1840–1885",
+    "restingPlace": "Ujjain, India",
+    "mazaarId": "mazar-e-najmi",
+    "note": null
+  },
+  {
+    "number": 48,
+    "name": "Syedna Abdulhusain Husamuddin RA",
+    "years": "1885–1891",
+    "restingPlace": "Ahmedabad, India",
+    "mazaarId": "mazar-e-qutbi",
+    "note": null
+  },
+  {
+    "number": 49,
+    "name": "Syedna Mohammed Burhanuddin RA",
+    "years": "1891–1906",
+    "restingPlace": "Surat, India",
+    "mazaarId": "mazar-e-saifee",
+    "note": null
+  },
+  {
+    "number": 50,
+    "name": "Syedna Abdullah Badruddin RA",
+    "years": "1906–1915",
+    "restingPlace": "Surat, India",
+    "mazaarId": "mazar-e-saifee",
+    "note": null
+  },
+  {
+    "number": 51,
+    "name": "Syedna Taher Saifuddin RA",
+    "years": "1915–1965",
+    "restingPlace": "Mumbai, India",
+    "mazaarId": "raudat-tahera",
+    "note": null
+  },
+  {
+    "number": 52,
+    "name": "Syedna Mohammed Burhanuddin RA",
+    "years": "1965–2014",
+    "restingPlace": "Mumbai, India",
+    "mazaarId": "raudat-tahera",
+    "note": null
+  }
+]

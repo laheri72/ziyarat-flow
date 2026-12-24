@@ -17,9 +17,21 @@ export default {
       },
     },
     extend: {
+      // The planner's larger reading sizes apply only inside .planner-root, which defines these variables.
+      fontSize: {
+        sm: ["var(--fs-sm, 0.875rem)", { lineHeight: "var(--lh-sm, 1.25rem)" }],
+        base: ["var(--fs-base, 1rem)", { lineHeight: "var(--lh-base, 1.5rem)" }],
+        lg: ["var(--fs-lg, 1.125rem)", { lineHeight: "var(--lh-lg, 1.75rem)" }],
+        xl: ["var(--fs-xl, 1.25rem)", { lineHeight: "var(--lh-xl, 1.75rem)" }],
+        "2xl": ["var(--fs-2xl, 1.5rem)", { lineHeight: "var(--lh-2xl, 2rem)" }],
+        "3xl": ["var(--fs-3xl, 1.875rem)", { lineHeight: "var(--lh-3xl, 2.25rem)" }],
+        "4xl": ["var(--fs-4xl, 2.25rem)", { lineHeight: "var(--lh-4xl, 2.5rem)" }],
+      },
       fontFamily: {
-        sans: ["Inter", "system-ui", "sans-serif"],
-        serif: ["Amiri", "Georgia", "serif"],
+        // The planner (src/planner) sets --planner-sans / --planner-serif on its own root; elsewhere these are unchanged.
+        sans: ["var(--planner-sans, Inter)", "system-ui", "sans-serif"],
+        serif: ["var(--planner-serif, Amiri)", "Georgia", "serif"],
+        kufi: ["var(--planner-kufi, Amiri)", "sans-serif"],
       },
       colors: {
         border: "hsl(var(--border))",
@@ -62,6 +74,13 @@ export default {
         header: {
           DEFAULT: "hsl(var(--header-bg))",
         },
+        marble: "#f7f7f4",
+        surface: "#ffffff",
+        ink: { DEFAULT: "#12302a", 2: "#3d5650", 3: "#5e6e68" },
+        line: { DEFAULT: "#dcdfd7", strong: "#b4bcb3" },
+        zari: { DEFAULT: "#b08a3e", deep: "#8a6620", wash: "#f4ecdb" },
+        estimate: { DEFAULT: "#3f4c8c", wash: "#e9ebf5" },
+        alert: { DEFAULT: "#9f3a22", wash: "#f8e9e4" },
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",
@@ -73,7 +92,13 @@ export default {
           ring: "hsl(var(--sidebar-ring))",
         },
       },
+      // The route planner's palette (src/planner/planner.css).
+      opacity: { 6: "0.06" },
+      spacing: { 13: "3.25rem" },
+      boxShadow: { lift: "0 1px 0 rgb(18 48 42 / 0.04), 0 12px 32px -12px rgb(18 48 42 / 0.18)" },
       borderRadius: {
+        control: "0.875rem",
+        panel: "1.375rem",
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",

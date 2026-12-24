@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { loginStudent } from "@/lib/auth";
@@ -117,6 +117,14 @@ export default function Login() {
               )}
             </Button>
           </form>
+
+          {/* Public ziyarat route planner, no login needed */}
+          <div className="mt-8 border-t border-border pt-6 text-center">
+            <p className="text-sm text-muted-foreground mb-2">Planning a ziyarat journey?</p>
+            <Link to="/planner" className="text-sm font-medium text-foreground underline underline-offset-4">
+              Open the ziyarat route planner
+            </Link>
+          </div>
 
           {/* Footer with link to github */}
           <p className="mt-8 text-center text-xs text-muted-foreground">
