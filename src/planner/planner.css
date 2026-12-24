@@ -1,0 +1,162 @@
+/*
+  Route planner styles. Everything is scoped to .planner-root so the rest of the app is untouched; the colours,
+  sizes and fonts the planner's classes use are defined in tailwind.config.ts.
+*/
+@import url("https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Reem+Kufi:wght@500&display=swap");
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+.planner-root {
+  --planner-sans: "Atkinson Hyperlegible Next";
+  --planner-serif: "Newsreader";
+  --planner-kufi: "Reem Kufi";
+
+  --fs-sm: 1rem;
+  --lh-sm: 1.5;
+  --fs-base: 1.125rem;
+  --lh-base: 1.6;
+  --fs-lg: 1.3125rem;
+  --lh-lg: 1.5;
+  --fs-xl: 1.5rem;
+  --lh-xl: 1.3;
+  --fs-2xl: 2.25rem;
+  --lh-2xl: 1.15;
+  --fs-3xl: 3rem;
+  --lh-3xl: 1.05;
+  --fs-4xl: 4.5rem;
+  --lh-4xl: 1;
+
+  --color-marble: #f7f7f4;
+  --color-surface: #ffffff;
+  --color-ink: #12302a;
+  --color-ink-2: #3d5650;
+  --color-ink-3: #5e6e68;
+  --color-line: #dcdfd7;
+  --color-line-strong: #b4bcb3;
+  --color-zari: #b08a3e;
+  --color-zari-deep: #8a6620;
+  --color-zari-wash: #f4ecdb;
+  --color-estimate: #3f4c8c;
+  --color-alert: #9f3a22;
+  --font-sans: "Atkinson Hyperlegible Next", ui-sans-serif, system-ui, sans-serif;
+  --radius-control: 0.875rem;
+  --shadow-lift: 0 1px 0 rgb(18 48 42 / 0.04), 0 12px 32px -12px rgb(18 48 42 / 0.18);
+
+  background-color: var(--color-marble);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: var(--fs-base);
+  line-height: 1.6;
+  font-feature-settings: "kern", "liga";
+  -webkit-font-smoothing: antialiased;
+  min-height: 100dvh;
+}
+
+.planner-root h1,
+.planner-root h2,
+.planner-root h3 {
+  font-family: var(--planner-serif), ui-serif, Georgia, serif;
+  text-wrap: balance;
+  letter-spacing: -0.012em;
+}
+
+.planner-root p {
+  text-wrap: pretty;
+}
+
+.planner-root :focus-visible {
+  outline: 3px solid var(--color-zari-deep);
+  outline-offset: 3px;
+  border-radius: 0.5rem;
+}
+
+.planner-root ::selection {
+  background: var(--color-zari-wash);
+  color: var(--color-ink);
+}
+
+/* The app's global rule forces 16px controls; the planner keeps its own sizes. */
+.planner-root input,
+.planner-root textarea,
+.planner-root select,
+.planner-root button {
+  font-size: inherit !important;
+}
+
+.site-container {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+@media (min-width: 40rem) {
+  .site-container {
+    padding-inline: 1.5rem;
+  }
+}
+@media (min-width: 64rem) {
+  .site-container {
+    padding-inline: 2.5rem;
+  }
+}
+.site-gutter {
+  padding-inline: 1rem;
+}
+@media (min-width: 40rem) {
+  .site-gutter {
+    padding-inline: 1.5rem;
+  }
+}
+@media (min-width: 64rem) {
+  .site-gutter {
+    padding-inline: 2.5rem;
+  }
+}
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* MapLibre controls and popups, restyled to match the planner. */
+.planner-root .maplibregl-ctrl-group {
+  border-radius: var(--radius-control) !important;
+  box-shadow: var(--shadow-lift) !important;
+  overflow: hidden;
+}
+
+.planner-root .maplibregl-ctrl-group button {
+  width: 2.75rem !important;
+  height: 2.75rem !important;
+}
+
+.planner-root .maplibregl-ctrl-attrib {
+  font-size: 0.75rem;
+}
+
+.planner-root .maplibregl-popup-content {
+  border-radius: 1rem !important;
+  padding: 0.875rem 1rem !important;
+  box-shadow: var(--shadow-lift) !important;
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+}
+
+.planner-root .maplibregl-popup-close-button {
+  width: 2.25rem;
+  height: 2.25rem;
+  font-size: 1.25rem;
+}
+
+@media print {
+  .planner-root {
+    background: #fff;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .planner-root *,
+  .planner-root *::before,
+  .planner-root *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
